@@ -1,0 +1,2433 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Python Roadmap — Para Devs Java/Spring</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+</head>
+<body>
+
+<!-- ═══════════════════════════ SIDEBAR ═══════════════════════════ -->
+<aside class="sidebar" id="sidebar">
+  <div class="sb-logo">
+    <div class="logo-icon">🐍</div>
+    <h1>Python Roadmap</h1>
+    <p>Para devs Java/Spring Boot</p>
+  </div>
+
+  <nav class="sb-nav">
+
+    <div class="sb-group">
+      <span class="sb-group-label">Introdução</span>
+      <button class="sb-link active" data-section="s00">
+        <span class="link-icon">🗺️</span> Visão Geral
+      </button>
+      <button class="sb-link" data-section="s01">
+        <span class="link-icon">⚖️</span> Ecossistema Comparado
+      </button>
+    </div>
+
+    <div class="sb-group">
+      <span class="sb-group-label">Fase 1 — Fundamentos</span>
+      <button class="sb-link" data-section="s02">
+        <span class="link-icon">🏗️</span> Ambiente & Ferramentas
+      </button>
+      <button class="sb-link" data-section="s03">
+        <span class="link-icon">📝</span> Sintaxe & Tipos
+      </button>
+      <button class="sb-link" data-section="s04">
+        <span class="link-icon">🎯</span> Funções & Closures
+      </button>
+      <button class="sb-link" data-section="s05">
+        <span class="link-icon">🏛️</span> OOP em Python
+      </button>
+    </div>
+
+    <div class="sb-group">
+      <span class="sb-group-label">Fase 2 — Intermediário</span>
+      <button class="sb-link" data-section="s06">
+        <span class="link-icon">📦</span> Módulos & Pacotes
+      </button>
+      <button class="sb-link" data-section="s07">
+        <span class="link-icon">⚡</span> Decorators & Generators
+      </button>
+      <button class="sb-link" data-section="s08">
+        <span class="link-icon">🧪</span> Erros & Testes
+      </button>
+    </div>
+
+    <div class="sb-group">
+      <span class="sb-group-label">Fase 3 — Backend</span>
+      <button class="sb-link" data-section="s09">
+        <span class="link-icon">🌐</span> FastAPI (= Spring Boot)
+      </button>
+      <button class="sb-link" data-section="s10">
+        <span class="link-icon">🗄️</span> Banco de Dados & ORM
+      </button>
+      <button class="sb-link" data-section="s11">
+        <span class="link-icon">🔐</span> Auth & Segurança
+      </button>
+    </div>
+
+    <div class="sb-group">
+      <span class="sb-group-label">Fase 4 — Avançado</span>
+      <button class="sb-link" data-section="s12">
+        <span class="link-icon">⚙️</span> Async & Concorrência
+      </button>
+      <button class="sb-link" data-section="s13">
+        <span class="link-icon">🐳</span> Docker & Deploy
+      </button>
+      <button class="sb-link" data-section="s14">
+        <span class="link-icon">🤖</span> Data Science & IA
+      </button>
+    </div>
+
+  </nav>
+</aside>
+
+<!-- ═══════════════════════════ MAIN ═══════════════════════════ -->
+<main class="main">
+
+  <!-- PROGRESS -->
+  <div class="progress-bar-wrap">
+    <div class="progress-bar-fill" id="progressFill"></div>
+  </div>
+
+  <!-- ════ HERO ════ -->
+  <header class="hero">
+    <div class="hero-eyebrow">🐍 Roadmap Completo</div>
+    <h1>Python para <span>Devs Java</span></h1>
+    <p class="hero-sub">
+      Aprenda Python do zero ao backend avançado usando sua expertise em Java/Spring Boot como âncora.
+      Cada conceito vem acompanhado da equivalência exata no ecossistema que você já domina.
+    </p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="stat-num">4</span>
+        <span class="stat-label">Fases de aprendizado</span>
+      </div>
+      <div class="hero-stat">
+        <span class="stat-num">13</span>
+        <span class="stat-label">Módulos detalhados</span>
+      </div>
+      <div class="hero-stat">
+        <span class="stat-num">~3mo</span>
+        <span class="stat-label">Duração estimada</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ════════════════════════════════════════
+       S00 — VISÃO GERAL
+  ════════════════════════════════════════ -->
+  <section class="section" id="s00">
+    <div class="mod-header">
+      <div class="mod-badge blue">🗺️</div>
+      <div>
+        <div class="mod-tag blue">Introdução</div>
+        <h2 class="mod-title">Visão Geral do Roadmap</h2>
+        <p class="mod-desc">Por que Python? Como sua base Java acelera o aprendizado?</p>
+      </div>
+    </div>
+
+    <div class="phase-banner blue">
+      <span class="phase-icon">🎯</span>
+      <div>
+        <h3>Objetivo deste guia</h3>
+        <p>Não começar do zero — e sim traduzir o que você já sabe. Python e Java compartilham 80% dos conceitos; a diferença está na sintaxe e nas convenções do ecossistema.</p>
+      </div>
+    </div>
+
+    <p class="section-subtitle">
+      Python é uma linguagem dinâmica, interpretada e multiparadigma. Enquanto Java é verbosa e explícita por design, Python prioriza legibilidade e produtividade. Para um dev Java, a curva de aprendizado é muito suave — o modelo mental de classes, herança, interfaces e injeção de dependência existe nos dois mundos.
+    </p>
+
+    <h3 class="section-title">As 4 Fases</h3>
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-tag blue">Fase 1 · 2-3 semanas</div>
+        <div class="card-icon">🏗️</div>
+        <h4>Fundamentos</h4>
+        <p>Ambiente, sintaxe, tipos, funções e OOP. O suficiente para substituir scripts Java por Python com confiança.</p>
+      </div>
+      <div class="card">
+        <div class="card-tag yellow">Fase 2 · 2-3 semanas</div>
+        <div class="card-icon">⚡</div>
+        <h4>Intermediário</h4>
+        <p>Módulos, pacotes, decorators (= AOP), generators e tratamento de erros com testes automatizados.</p>
+      </div>
+      <div class="card">
+        <div class="card-tag green">Fase 3 · 3-4 semanas</div>
+        <div class="card-icon">🌐</div>
+        <h4>Backend com FastAPI</h4>
+        <p>FastAPI (= Spring Boot), SQLAlchemy (= JPA/Hibernate), Alembic (= Flyway) e autenticação JWT.</p>
+      </div>
+      <div class="card">
+        <div class="card-tag purple">Fase 4 · ongoing</div>
+        <div class="card-icon">🚀</div>
+        <h4>Avançado & Especialização</h4>
+        <p>Async/await, concorrência, Docker, deploy e trilha de Data Science / IA se quiser se especializar.</p>
+      </div>
+    </div>
+
+    <div class="callout callout-java">
+      <span class="callout-icon"></span>
+      <div class="callout-body">
+        <strong>Vantagem do dev Java</strong>
+        <p>Você já sabe: OOP, injeção de dependência, REST, banco de dados, testes unitários, Docker e CI/CD. Vai precisar aprender: sintaxe Python, tipagem dinâmica, ecossistema de libs e convenções idiomáticas (Pythonic code).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       S01 — ECOSSISTEMA COMPARADO
+  ════════════════════════════════════════ -->
+  <section class="section" id="s01">
+    <div class="mod-header">
+      <div class="mod-badge yellow">⚖️</div>
+      <div>
+        <div class="mod-tag yellow">Referência</div>
+        <h2 class="mod-title">Ecossistema Java/Spring ↔ Python</h2>
+        <p class="mod-desc">O mapa completo de equivalências entre os dois mundos.</p>
+      </div>
+    </div>
+
+    <div class="compare-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Conceito / Papel</th>
+            <th>☕ Java / Spring Boot</th>
+            <th>🐍 Python</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Linguagem</td>
+            <td>Java 17/21</td>
+            <td>Python 3.11+</td>
+          </tr>
+          <tr>
+            <td>Gerenciador de dependências</td>
+            <td>Maven / Gradle</td>
+            <td><code>pip</code> + <code>Poetry</code> / <code>uv</code></td>
+          </tr>
+          <tr>
+            <td>Arquivo de dependências</td>
+            <td><code>pom.xml</code> / <code>build.gradle</code></td>
+            <td><code>pyproject.toml</code> / <code>requirements.txt</code></td>
+          </tr>
+          <tr>
+            <td>Ambiente isolado</td>
+            <td>Escopo do projeto Maven</td>
+            <td><code>venv</code> / <code>virtualenv</code> / <code>conda</code></td>
+          </tr>
+          <tr>
+            <td>Framework web principal</td>
+            <td>Spring Boot + Spring MVC</td>
+            <td>FastAPI / Django / Flask</td>
+          </tr>
+          <tr>
+            <td>Framework web leve</td>
+            <td>Spring WebFlux</td>
+            <td>Starlette / FastAPI</td>
+          </tr>
+          <tr>
+            <td>ORM</td>
+            <td>JPA / Hibernate</td>
+            <td>SQLAlchemy / Tortoise ORM</td>
+          </tr>
+          <tr>
+            <td>Migrations de banco</td>
+            <td>Flyway / Liquibase</td>
+            <td>Alembic</td>
+          </tr>
+          <tr>
+            <td>Injeção de dependência</td>
+            <td><code>@Autowired</code>, <code>@Bean</code></td>
+            <td>FastAPI <code>Depends()</code> / <code>dependency-injector</code></td>
+          </tr>
+          <tr>
+            <td>Anotações / Decorators</td>
+            <td><code>@Component</code>, <code>@Service</code>, <code>@RestController</code></td>
+            <td><code>@app.get()</code>, <code>@router.post()</code>, <code>@dataclass</code></td>
+          </tr>
+          <tr>
+            <td>Validação de dados</td>
+            <td>Bean Validation (<code>@NotNull</code>, <code>@Valid</code>)</td>
+            <td>Pydantic (<code>BaseModel</code>)</td>
+          </tr>
+          <tr>
+            <td>Serialização JSON</td>
+            <td>Jackson</td>
+            <td>Pydantic / <code>json</code> stdlib</td>
+          </tr>
+          <tr>
+            <td>Testes unitários</td>
+            <td>JUnit 5 + Mockito</td>
+            <td>pytest + unittest.mock</td>
+          </tr>
+          <tr>
+            <td>Testes de integração HTTP</td>
+            <td>MockMvc / TestRestTemplate</td>
+            <td>FastAPI <code>TestClient</code> (httpx)</td>
+          </tr>
+          <tr>
+            <td>Logging</td>
+            <td>SLF4J + Logback</td>
+            <td>stdlib <code>logging</code> / <code>loguru</code></td>
+          </tr>
+          <tr>
+            <td>Variáveis de ambiente / Config</td>
+            <td><code>application.yml</code> + <code>@Value</code></td>
+            <td><code>python-dotenv</code> + <code>pydantic-settings</code></td>
+          </tr>
+          <tr>
+            <td>Tarefas agendadas</td>
+            <td><code>@Scheduled</code> / Quartz</td>
+            <td><code>APScheduler</code> / <code>celery beat</code></td>
+          </tr>
+          <tr>
+            <td>Fila de mensagens</td>
+            <td>Spring AMQP (RabbitMQ) / Spring Kafka</td>
+            <td><code>aio-pika</code> / <code>aiokafka</code> / <code>celery</code></td>
+          </tr>
+          <tr>
+            <td>Cache</td>
+            <td>Spring Cache + Redis</td>
+            <td><code>redis-py</code> / <code>aiocache</code></td>
+          </tr>
+          <tr>
+            <td>HTTP Client</td>
+            <td>RestTemplate / WebClient / Feign</td>
+            <td><code>httpx</code> / <code>requests</code></td>
+          </tr>
+          <tr>
+            <td>Documentação API</td>
+            <td>SpringDoc (Swagger UI)</td>
+            <td>FastAPI built-in (Swagger UI automático)</td>
+          </tr>
+          <tr>
+            <td>REPL interativo</td>
+            <td>jshell (Java 9+)</td>
+            <td><code>python</code> / <code>ipython</code> / Jupyter</td>
+          </tr>
+          <tr>
+            <td>Build / distribuição</td>
+            <td>Maven package → JAR/WAR</td>
+            <td><code>Poetry build</code> → wheel / sdist</td>
+          </tr>
+          <tr>
+            <td>Repositório de pacotes</td>
+            <td>Maven Central / Nexus</td>
+            <td>PyPI (pypi.org)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout callout-tip">
+      <span class="callout-icon"></span>
+      <div class="callout-body">
+        <strong>Dica de estudo</strong>
+        <p>Volte a esta tabela sempre que encontrar um novo conceito Python. Pergunte-se: "qual é o equivalente disso no Spring?" — sua intuição sobre o papel da ferramenta vai acelerar o entendimento.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       S02 — AMBIENTE & FERRAMENTAS
+  ════════════════════════════════════════ -->
+  <section class="section" id="s02">
+    <div class="mod-header">
+      <div class="mod-badge blue">🏗️</div>
+      <div>
+        <div class="mod-tag blue">Fase 1</div>
+        <h2 class="mod-title">Ambiente & Ferramentas</h2>
+        <p class="mod-desc">Instalação, virtualenvs, gerenciadores de pacotes e estrutura de projeto.</p>
+      </div>
+    </div>
+
+    <div class="phase-banner blue">
+      <span class="phase-icon">🏗️</span>
+      <div>
+        <h3>Fase 1 — Fundamentos</h3>
+        <p>Configure seu ambiente antes de escrever uma linha de código Python de produção.</p>
+      </div>
+    </div>
+
+    <h3 class="section-title">Por que virtualenv?</h3>
+    <p class="section-subtitle">
+      Em Java, cada projeto tem seu próprio <code>pom.xml</code> e o Maven resolve as dependências isoladamente. Em Python, o interpretador global é compartilhado entre todos os projetos do sistema — sem isolamento, versões de bibliotecas colidem. O <strong>virtualenv</strong> cria um interpretador Python isolado por projeto.
+    </p>
+
+    <div class="callout callout-java">
+      <span class="callout-icon"></span>
+      <div class="callout-body">
+        <strong>Analogia Java</strong>
+        <p>O virtualenv é o equivalente ao escopo de classpath de cada projeto Maven. Sem ele, seria como se todos os seus projetos compartilhassem o mesmo <code>~/.m2/repository</code> sem version pinning — desastre garantido.</p>
+      </div>
+    </div>
+
+    <h3 class="section-title">Opções de Gerenciamento</h3>
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-tag blue">Moderno · Recomendado</div>
+        <div class="card-icon">📦</div>
+        <h4>Poetry</h4>
+        <p>Gerencia dependências + virtualenv + build + publicação. O equivalente mais completo ao Maven. Usa <code>pyproject.toml</code>.</p>
+      </div>
+      <div class="card">
+        <div class="card-tag yellow">Ultra-rápido · 2024+</div>
+        <div class="card-icon">⚡</div>
+        <h4>uv</h4>
+        <p>Substituto moderno do pip, escrito em Rust. 10-100x mais rápido. Substitui pip + virtualenv + pip-tools.</p>
+      </div>
+      <div class="card">
+        <div class="card-tag gray">Clássico · Simples</div>
+        <div class="card-icon">🔧</div>
+        <h4>pip + venv</h4>
+        <p>Ferramentas embutidas no Python. Sem lock file automático. Bom para começar, frágil em produção.</p>
+      </div>
+      <div class="card">
+        <div class="card-tag purple">Data Science</div>
+        <div class="card-icon">🔬</div>
+        <h4>conda / miniconda</h4>
+        <p>Gerencia Python + dependências de sistema (C libs). Popular no mundo de Data Science e Machine Learning.</p>
+      </div>
+    </div>
+
+    <h3 class="section-title">Setup com Poetry (recomendado)</h3>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">bash</span>
+        <span class="code-label">Instalação & Projeto Novo</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-bash"># 1. Instalar Poetry
+curl -sSL https://install.python-poetry.org | python3 -
+
+# 2. Criar projeto novo (equivalente ao Spring Initializr)
+poetry new minha-api
+cd minha-api
+
+# 3. Estrutura gerada:
+# minha-api/
+# ├── pyproject.toml       ← equivalente ao pom.xml
+# ├── README.md
+# ├── minha_api/
+# │   └── __init__.py      ← marca o pacote Python
+# └── tests/
+#     └── __init__.py
+
+# 4. Adicionar dependências (equivalente ao mvn dependency:add)
+poetry add fastapi uvicorn sqlalchemy pydantic
+
+# 5. Adicionar dependência de dev (equivalente ao <scope>test</scope>)
+poetry add --group dev pytest pytest-asyncio httpx
+
+# 6. Ativar o ambiente virtual
+poetry shell
+
+# 7. Rodar o projeto
+uvicorn minha_api.main:app --reload</code></pre>
+    </div>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">toml</span>
+        <span class="code-label">pyproject.toml — equivalente ao pom.xml</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-toml">[tool.poetry]
+name = "minha-api"
+version = "0.1.0"
+description = "API Python com FastAPI"
+authors = ["Douglas Santos"]
+python = "^3.11"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.111.0"
+uvicorn = {extras = ["standard"], version = "^0.30.0"}
+sqlalchemy = "^2.0.0"
+pydantic = "^2.7.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+pytest-asyncio = "^0.23.0"
+httpx = "^0.27.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"</code></pre>
+    </div>
+
+    <h3 class="section-title">Estrutura de Projeto — Fases 1 e 2</h3>
+
+    <p class="section-subtitle">
+      Nas fases iniciais, use uma estrutura simples e plana. O objetivo é aprender Python e FastAPI sem o overhead de manter contratos arquiteturais ao mesmo tempo. A estrutura hexagonal real vem na Fase 3, quando você já tem fluência na linguagem.
+    </p>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">text</span>
+        <span class="code-label">Estrutura simples — Fases 1 e 2</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-text">minha-api/
+├── pyproject.toml        # pom.xml
+├── .env                  # application.yml (variáveis de ambiente)
+├── tests/
+│   └── test_main.py
+└── app/
+    ├── main.py           # SpringApplication.run() + rotas
+    ├── models.py         # @Entity + DTOs (Pydantic)
+    ├── services.py       # @Service — regras de negócio
+    ├── database.py       # DataSource + SessionFactory
+    └── exceptions.py     # Custom exceptions</code></pre>
+    </div>
+
+    <div class="callout callout-tip">
+      <span class="callout-icon"></span>
+      <div class="callout-body">
+        <strong>Quando evoluir a estrutura?</strong>
+        <p>Quando você estiver confortável com sintaxe Python, Pydantic, async/await e SQLAlchemy — ou seja, na Fase 3. Lá a estrutura evolui para Hexagonal de verdade, com Ports como ABCs e Adapters implementando-os. Você já tem o modelo mental do Java, só precisará traduzir para Python.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       S03 — SINTAXE & TIPOS
+  ════════════════════════════════════════ -->
+  <section class="section" id="s03">
+    <div class="mod-header">
+      <div class="mod-badge blue">📝</div>
+      <div>
+        <div class="mod-tag blue">Fase 1</div>
+        <h2 class="mod-title">Sintaxe & Tipos</h2>
+        <p class="mod-desc">Variáveis, tipos nativos, coleções, controle de fluxo e type hints.</p>
+      </div>
+    </div>
+
+    <h3 class="section-title">Diferenças fundamentais de sintaxe</h3>
+
+    <div class="compare-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr><th>Conceito</th><th>☕ Java</th><th>🐍 Python</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Declaração de variável</td>
+            <td><code>String nome = "Douglas";</code></td>
+            <td><code>nome = "Douglas"</code></td>
+          </tr>
+          <tr>
+            <td>Tipagem estática (opcional)</td>
+            <td><code>int idade = 30;</code></td>
+            <td><code>idade: int = 30</code></td>
+          </tr>
+          <tr>
+            <td>Blocos de código</td>
+            <td>Chaves <code>{ }</code></td>
+            <td>Indentação (4 espaços)</td>
+          </tr>
+          <tr>
+            <td>Fim de linha</td>
+            <td>Ponto e vírgula <code>;</code></td>
+            <td>Quebra de linha (implícito)</td>
+          </tr>
+          <tr>
+            <td>Null</td>
+            <td><code>null</code></td>
+            <td><code>None</code></td>
+          </tr>
+          <tr>
+            <td>Boolean</td>
+            <td><code>true</code> / <code>false</code></td>
+            <td><code>True</code> / <code>False</code></td>
+          </tr>
+          <tr>
+            <td>String multiline</td>
+            <td><code>"""..."""</code> (Java 15+)</td>
+            <td><code>"""..."""</code> ou <code>'''...'''</code></td>
+          </tr>
+          <tr>
+            <td>String interpolation</td>
+            <td><code>String.format() / %s</code></td>
+            <td><code>f"Olá {nome}!"</code> (f-string)</td>
+          </tr>
+          <tr>
+            <td>Lista</td>
+            <td><code>List&lt;String&gt; lista = new ArrayList&lt;&gt;();</code></td>
+            <td><code>lista = []</code> ou <code>lista: list[str] = []</code></td>
+          </tr>
+          <tr>
+            <td>Map / Dicionário</td>
+            <td><code>Map&lt;String, Integer&gt; map = new HashMap&lt;&gt;();</code></td>
+            <td><code>mapa: dict[str, int] = {}</code></td>
+          </tr>
+          <tr>
+            <td>Tupla (imutável)</td>
+            <td>Records (Java 16+) / <code>List.of()</code></td>
+            <td><code>tupla = (1, "dois", 3.0)</code></td>
+          </tr>
+          <tr>
+            <td>Set</td>
+            <td><code>Set&lt;String&gt; set = new HashSet&lt;&gt;();</code></td>
+            <td><code>conjunto = {1, 2, 3}</code></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">Tipos & Coleções — lado a lado com Java</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python"># ─── TIPOS BÁSICOS ───────────────────────────────────────────────
+# Java: int, long, double, boolean, String
+inteiro: int = 42
+decimal: float = 3.14
+texto: str = "Python"
+booleano: bool = True
+nulo = None                    # Java: null
+
+# ─── F-STRINGS (= String.format ou interpolação Java 21) ─────────
+nome = "Douglas"
+linguagem = "Python"
+print(f"Olá, {nome}! Bem-vindo ao {linguagem}!")
+# Suporte a expressões:
+print(f"2 + 2 = {2 + 2}")
+print(f"Nome uppercase: {nome.upper()}")
+
+# ─── LISTAS (= ArrayList<T>) ──────────────────────────────────────
+linguagens: list[str] = ["Java", "Python", "Go"]
+linguagens.append("Rust")         # .add()
+linguagens.remove("Go")           # .remove()
+print(linguagens[0])              # get(0) — "Java"
+print(linguagens[-1])             # último elemento — "Rust"
+print(linguagens[1:3])            # slice — ["Python", "Rust"]
+
+# ─── DICT (= HashMap<K,V>) ────────────────────────────────────────
+config: dict[str, str] = {
+    "host": "localhost",
+    "port": "8080",
+    "db": "postgres"
+}
+config["timeout"] = "30"          # put()
+print(config.get("host", "default"))  # getOrDefault()
+print("host" in config)           # containsKey()
+
+# ─── TUPLAS (imutável — = Records Java 16+) ───────────────────────
+coordenada: tuple[float, float] = (-22.9, -43.1)
+lat, lon = coordenada             # destructuring (= pattern matching)
+
+# ─── SETS (= HashSet<T>) ──────────────────────────────────────────
+permissoes: set[str] = {"read", "write", "admin"}
+permissoes.add("delete")
+permissoes.discard("admin")       # remove sem lançar exceção
+
+# ─── CONTROLE DE FLUXO ────────────────────────────────────────────
+# Java: if (x > 0) { ... } else if (x < 0) { ... } else { ... }
+x = 10
+if x > 0:
+    print("positivo")
+elif x < 0:
+    print("negativo")
+else:
+    print("zero")
+
+# ─── FOR (= enhanced for / stream forEach) ───────────────────────
+for lang in linguagens:
+    print(lang)
+
+# Com índice (= IntStream.range())
+for i, lang in enumerate(linguagens):
+    print(f"{i}: {lang}")
+
+# ─── COMPREHENSION (= .stream().filter().map().collect()) ─────────
+# Java: linguagens.stream().filter(l -> l.startsWith("J")).collect(toList())
+com_j = [l for l in linguagens if l.startswith("J")]
+
+numeros_pares = [n for n in range(10) if n % 2 == 0]
+
+# Dict comprehension (= Collectors.toMap())
+tamanhos = {lang: len(lang) for lang in linguagens}
+
+# ─── MATCH (= switch expression Java 21) ──────────────────────────
+status = "ATIVO"
+match status:
+    case "ATIVO":
+        print("Usuário ativo")
+    case "INATIVO":
+        print("Usuário inativo")
+    case _:
+        print("Status desconhecido")  # default</code></pre>
+    </div>
+
+    <h3 class="section-title">Type Hints — Tipagem Opcional</h3>
+    <p class="section-subtitle">Python é dinamicamente tipado, mas suporta <strong>type hints</strong> desde o 3.5. Não são verificados em runtime (diferente do Java), mas o mypy e IDEs como PyCharm/VSCode usam para análise estática.</p>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">Type Hints — Python moderno (3.10+)</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python">from typing import Optional, Union
+
+# Equivalente a Optional<String> do Java
+def buscar_usuario(id: int) -> Optional[str]:
+    if id > 0:
+        return "Douglas"
+    return None
+
+# Union (= tipo A | tipo B — Java 21 pattern matching)
+def processar(valor: int | str) -> str:
+    if isinstance(valor, int):
+        return f"Número: {valor}"
+    return f"Texto: {valor}"
+
+# Genéricos
+from typing import TypeVar, Generic
+
+T = TypeVar('T')
+
+class Repositorio(Generic[T]):
+    def buscar(self, id: int) -> Optional[T]:
+        ...
+
+# Verificação de tipo em runtime
+valor = "hello"
+if isinstance(valor, str):      # Java: instanceof
+    print(valor.upper())
+
+# mypy — verificador estático (= javac com -Xlint)
+# pip install mypy
+# mypy meu_arquivo.py</code></pre>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       S04 — FUNÇÕES & CLOSURES
+  ════════════════════════════════════════ -->
+  <section class="section" id="s04">
+    <div class="mod-header">
+      <div class="mod-badge blue">🎯</div>
+      <div>
+        <div class="mod-tag blue">Fase 1</div>
+        <h2 class="mod-title">Funções & Closures</h2>
+        <p class="mod-desc">Funções de primeira classe, lambdas, *args, **kwargs e closures.</p>
+      </div>
+    </div>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">Funções — comparação Java vs Python</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python"># ─── FUNÇÃO BÁSICA ────────────────────────────────────────────────
+# Java: public String saudar(String nome) { return "Olá, " + nome; }
+def saudar(nome: str) -> str:
+    return f"Olá, {nome}!"
+
+# ─── PARÂMETROS DEFAULT (= method overloading Java) ───────────────
+# Java precisa de sobrecarga; Python usa default values:
+def criar_usuario(nome: str, ativo: bool = True, role: str = "USER") -> dict:
+    return {"nome": nome, "ativo": ativo, "role": role}
+
+criar_usuario("Douglas")                  # ativo=True, role="USER"
+criar_usuario("Ana", role="ADMIN")        # ativo=True, role="ADMIN"
+criar_usuario("Bob", False, "GUEST")      # posicional
+
+# ─── KEYWORD ARGUMENTS ────────────────────────────────────────────
+# Java não tem isso nativamente — Python chama por nome:
+criar_usuario(nome="Carlos", role="ADMIN", ativo=False)
+
+# ─── *args (= varargs Java) ───────────────────────────────────────
+# Java: public int somar(int... numeros)
+def somar(*numeros: int) -> int:
+    return sum(numeros)
+
+somar(1, 2, 3, 4, 5)  # → 15
+
+# ─── **kwargs (= Map<String, Object> params) ─────────────────────
+def log_evento(evento: str, **metadata) -> None:
+    print(f"[{evento}]", metadata)
+
+log_evento("LOGIN", user_id=42, ip="192.168.1.1", timestamp="2024-01-01")
+
+# ─── LAMBDA (= lambdas Java — Função Anônima) ────────────────────
+# Java: Comparator<String> comp = (a, b) -> a.length() - b.length();
+ordenar_por_tamanho = lambda s: len(s)
+nomes = ["Ana", "Carlos", "Bo", "Douglas"]
+nomes.sort(key=ordenar_por_tamanho)   # → ["Bo", "Ana", "Carlos", "Douglas"]
+
+# Mais idiomático:
+nomes.sort(key=len)
+
+# ─── FUNÇÕES DE ALTA ORDEM ────────────────────────────────────────
+# Java: stream().map(), stream().filter(), stream().reduce()
+numeros = [1, 2, 3, 4, 5, 6]
+
+pares = list(filter(lambda n: n % 2 == 0, numeros))    # [2, 4, 6]
+dobrados = list(map(lambda n: n * 2, numeros))          # [2, 4, 6, 8, 10, 12]
+
+# MAIS PYTHÔNICO: list comprehensions
+pares = [n for n in numeros if n % 2 == 0]
+dobrados = [n * 2 for n in numeros]
+
+# reduce (= stream().reduce())
+from functools import reduce
+soma = reduce(lambda acc, n: acc + n, numeros, 0)   # 21
+
+# ─── CLOSURES ─────────────────────────────────────────────────────
+# Java: Inner classes ou lambdas capturando effectively final vars
+def criar_multiplicador(fator: int):
+    def multiplicar(numero: int) -> int:
+        return numero * fator          # captura "fator" da closure
+    return multiplicar
+
+dobrar = criar_multiplicador(2)
+triplicar = criar_multiplicador(3)
+print(dobrar(5))      # 10
+print(triplicar(5))   # 15
+
+# ─── FUNÇÕES COMO PARÂMETROS ──────────────────────────────────────
+from typing import Callable
+
+def executar_com_log(operacao: Callable[[int, int], int], a: int, b: int) -> int:
+    print(f"Executando operação com {a} e {b}")
+    resultado = operacao(a, b)
+    print(f"Resultado: {resultado}")
+    return resultado
+
+executar_com_log(lambda a, b: a + b, 10, 20)   # → 30</code></pre>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       S05 — OOP EM PYTHON
+  ════════════════════════════════════════ -->
+  <section class="section" id="s05">
+    <div class="mod-header">
+      <div class="mod-badge blue">🏛️</div>
+      <div>
+        <div class="mod-tag blue">Fase 1</div>
+        <h2 class="mod-title">OOP em Python</h2>
+        <p class="mod-desc">Classes, herança, interfaces (ABC), dataclasses e dunder methods.</p>
+      </div>
+    </div>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">Classes — Java vs Python lado a lado</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python">from abc import ABC, abstractmethod
+from dataclasses import dataclass, field
+from typing import Optional
+
+# ─── INTERFACE (= interface Java / Port Hexagonal) ────────────────
+# Java: public interface RepositorioPedido { List<Pedido> listarTodos(); }
+class RepositorioPedido(ABC):
+
+    @abstractmethod
+    def listar_todos(self) -> list["Pedido"]:
+        ...
+
+    @abstractmethod
+    def buscar_por_id(self, id: int) -> Optional["Pedido"]:
+        ...
+
+    @abstractmethod
+    def salvar(self, pedido: "Pedido") -> "Pedido":
+        ...
+
+
+# ─── DATACLASS (= @Data Lombok / Record Java 16+) ─────────────────
+# Java: public record Pedido(int id, String descricao, float valor) {}
+@dataclass
+class Pedido:
+    id: int
+    descricao: str
+    valor: float
+    ativo: bool = True
+    tags: list[str] = field(default_factory=list)   # evita mutável como default
+
+    # Método de instância (= método Java)
+    def calcular_com_imposto(self, taxa: float = 0.1) -> float:
+        return self.valor * (1 + taxa)
+
+    # Propriedade (= @Getter com lógica)
+    @property
+    def descricao_formatada(self) -> str:
+        return f"[{self.id}] {self.descricao} — R$ {self.valor:.2f}"
+
+
+# ─── CLASSE COM ENCAPSULAMENTO ────────────────────────────────────
+# Java: private, protected, public + getters/setters
+class ContaBancaria:
+
+    def __init__(self, titular: str, saldo_inicial: float = 0.0):
+        self.titular = titular           # "público"
+        self._historico: list = []       # "_" = convenção "protected"
+        self.__saldo = saldo_inicial     # "__" = "private" (name mangling)
+
+    # @property = @Getter
+    @property
+    def saldo(self) -> float:
+        return self.__saldo
+
+    # @setter = @Setter com validação
+    @saldo.setter
+    def saldo(self, valor: float) -> None:
+        if valor < 0:
+            raise ValueError("Saldo não pode ser negativo")
+        self.__saldo = valor
+
+    def depositar(self, valor: float) -> None:
+        self.__saldo += valor
+        self._historico.append(f"+R${valor:.2f}")
+
+    # __repr__ (= toString())
+    def __repr__(self) -> str:
+        return f"ContaBancaria(titular={self.titular!r}, saldo={self.__saldo:.2f})"
+
+    # __eq__ (= equals())
+    def __eq__(self, other: object) -> bool:
+        if not isinstance(other, ContaBancaria):
+            return NotImplemented
+        return self.titular == other.titular
+
+    # __hash__ (= hashCode())
+    def __hash__(self) -> int:
+        return hash(self.titular)
+
+
+# ─── HERANÇA (= extends Java) ────────────────────────────────────
+class Animal:
+    def __init__(self, nome: str):
+        self.nome = nome
+
+    def som(self) -> str:
+        raise NotImplementedError
+
+    def __str__(self) -> str:
+        return f"{self.__class__.__name__}({self.nome})"
+
+
+class Cachorro(Animal):
+
+    def __init__(self, nome: str, raca: str):
+        super().__init__(nome)          # super() sem parâmetros (diferente de Java)
+        self.raca = raca
+
+    def som(self) -> str:
+        return "Au au!"
+
+
+# ─── IMPLEMENTAÇÃO DE INTERFACE (= implements Java) ───────────────
+class RepositorioPedidoEmMemoria(RepositorioPedido):
+
+    def __init__(self):
+        self._dados: dict[int, Pedido] = {}
+
+    def listar_todos(self) -> list[Pedido]:
+        return list(self._dados.values())
+
+    def buscar_por_id(self, id: int) -> Optional[Pedido]:
+        return self._dados.get(id)
+
+    def salvar(self, pedido: Pedido) -> Pedido:
+        self._dados[pedido.id] = pedido
+        return pedido
+
+
+# ─── EXEMPLO DE USO ───────────────────────────────────────────────
+repo = RepositorioPedidoEmMemoria()
+p1 = Pedido(id=1, descricao="Notebook", valor=4500.00)
+repo.salvar(p1)
+print(repo.listar_todos())            # [Pedido(id=1, ...)]
+print(p1.descricao_formatada)        # [1] Notebook — R$ 4500.00
+print(p1.calcular_com_imposto(0.15)) # 5175.0</code></pre>
+    </div>
+
+    <div class="callout callout-java">
+      <span class="callout-icon"></span>
+      <div class="callout-body">
+        <strong>Python não tem modificadores de acesso reais</strong>
+        <p>Em Python, <code>_</code> (um underscore) é convenção para "interno/protegido" e <code>__</code> (dois underscores) causa name mangling, tornando o atributo difícil de acessar externamente. Mas nada impede o acesso — é uma convenção, não um enforcement da linguagem.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       S06 — MÓDULOS & PACOTES
+  ════════════════════════════════════════ -->
+  <section class="section" id="s06">
+    <div class="mod-header">
+      <div class="mod-badge yellow">📦</div>
+      <div>
+        <div class="mod-tag yellow">Fase 2</div>
+        <h2 class="mod-title">Módulos & Pacotes</h2>
+        <p class="mod-desc">Importações, organização de código, __init__.py e publicação no PyPI.</p>
+      </div>
+    </div>
+
+    <div class="phase-banner yellow">
+      <span class="phase-icon">⚡</span>
+      <div>
+        <h3>Fase 2 — Intermediário</h3>
+        <p>Domine a organização de código Python e o ecossistema de pacotes antes de entrar no backend.</p>
+      </div>
+    </div>
+
+    <div class="callout callout-java">
+      <span class="callout-icon"></span>
+      <div class="callout-body">
+        <strong>Módulo Python ≈ Classe Java / Arquivo Java</strong>
+        <p>Em Java, cada arquivo <code>.java</code> geralmente contém uma classe pública. Em Python, cada arquivo <code>.py</code> é um módulo — pode conter múltiplas classes, funções e variáveis. Um diretório com <code>__init__.py</code> é um pacote (= package Java).</p>
+      </div>
+    </div>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">Importações — todas as formas</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python"># ─── IMPORT ABSOLUTO (recomendado) ───────────────────────────────
+# Java: import com.exemplo.domain.Pedido;
+from app.domain.models import Pedido          # importa a classe
+from app.application import services          # importa o módulo
+
+# ─── IMPORT RELATIVO (dentro do mesmo pacote) ─────────────────────
+# Java: import usualmente absoluto; Python permite relativo:
+from .models import Pedido                    # mesmo diretório
+from ..config import settings                 # diretório pai
+
+# ─── IMPORT COM ALIAS ─────────────────────────────────────────────
+import numpy as np                            # convenção da comunidade
+import pandas as pd
+from datetime import datetime as dt
+
+# ─── IMPORT SELETIVO ─────────────────────────────────────────────
+from typing import Optional, Union, List      # evita importar tudo
+from pathlib import Path
+
+# ─── EVITE "import *" ────────────────────────────────────────────
+# from modulo import *  ← polui o namespace (= "import static *" Java)
+
+# ─── __init__.py — controla o que é público do pacote ─────────────
+# arquivo: app/domain/__init__.py
+# __all__ = ["Pedido", "StatusPedido"]  ← equivalente ao "exports" do módulo
+
+# ─── STDLIB ESSENCIAL ─────────────────────────────────────────────
+import os                      # Sistema operacional
+import sys                     # Interpretador Python
+import json                    # JSON (= Jackson)
+import re                      # Regex
+import math                    # Matemática
+import datetime                # Data/hora (= LocalDate Java)
+import pathlib                 # Arquivos/diretórios (= Path Java)
+import collections             # deque, Counter, defaultdict
+import itertools               # combinações, permutações, groupby
+import functools               # reduce, lru_cache, partial
+
+from pathlib import Path
+from datetime import datetime, date, timedelta
+
+hoje = date.today()
+agora = datetime.now()
+amanha = hoje + timedelta(days=1)
+print(agora.strftime("%Y-%m-%d %H:%M:%S"))</code></pre>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       S07 — DECORATORS & GENERATORS
+  ════════════════════════════════════════ -->
+  <section class="section" id="s07">
+    <div class="mod-header">
+      <div class="mod-badge yellow">⚡</div>
+      <div>
+        <div class="mod-tag yellow">Fase 2</div>
+        <h2 class="mod-title">Decorators & Generators</h2>
+        <p class="mod-desc">Decorators (= AOP Spring), context managers e generators (= Streams lazy).</p>
+      </div>
+    </div>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">Decorators — equivalente ao AOP do Spring</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python">import time
+import functools
+from typing import Callable, Any
+
+# ─── DECORATOR SIMPLES ────────────────────────────────────────────
+# Spring AOP: @Around("execution(* com.exemplo..*(..))")
+# Python: função que envolve outra função
+
+def log_tempo(func: Callable) -> Callable:
+    @functools.wraps(func)          # preserva metadata da função original
+    def wrapper(*args, **kwargs) -> Any:
+        inicio = time.time()
+        resultado = func(*args, **kwargs)
+        fim = time.time()
+        print(f"[{func.__name__}] executou em {fim - inicio:.3f}s")
+        return resultado
+    return wrapper
+
+# Uso — mesma sintaxe do @Component, @Service, etc.
+@log_tempo
+def buscar_pedidos(status: str) -> list:
+    time.sleep(0.1)                 # simulando I/O
+    return [{"id": 1, "status": status}]
+
+buscar_pedidos("ATIVO")             # [buscar_pedidos] executou em 0.100s
+
+
+# ─── DECORATOR COM PARÂMETROS ─────────────────────────────────────
+# Spring: @Cacheable(value = "pedidos", key = "#id")
+def cache_simples(ttl_segundos: int = 60):
+    def decorador(func: Callable) -> Callable:
+        _cache: dict = {}
+        _timestamps: dict = {}
+
+        @functools.wraps(func)
+        def wrapper(*args) -> Any:
+            agora = time.time()
+            if args in _cache and (agora - _timestamps[args]) < ttl_segundos:
+                print(f"[CACHE HIT] {func.__name__}{args}")
+                return _cache[args]
+            resultado = func(*args)
+            _cache[args] = resultado
+            _timestamps[args] = agora
+            return resultado
+        return wrapper
+    return decorador
+
+@cache_simples(ttl_segundos=30)
+def buscar_usuario(user_id: int) -> dict:
+    print(f"[DB] Buscando usuário {user_id}")
+    return {"id": user_id, "nome": "Douglas"}
+
+buscar_usuario(42)   # [DB] Buscando usuário 42
+buscar_usuario(42)   # [CACHE HIT] buscar_usuario(42,)
+
+
+# ─── CONTEXT MANAGER (= try-with-resources Java) ─────────────────
+# Java: try (Connection conn = dataSource.getConnection()) { ... }
+from contextlib import contextmanager
+
+@contextmanager
+def sessao_banco():
+    print("Abrindo sessão")
+    sessao = {"conexoes": []}          # simulação
+    try:
+        yield sessao
+        print("Commit")
+    except Exception as e:
+        print(f"Rollback: {e}")
+        raise
+    finally:
+        print("Fechando sessão")
+
+with sessao_banco() as sessao:
+    sessao["conexoes"].append("query 1")
+    # Se lançar exceção: Rollback automático
+
+
+# ─── GENERATORS (= Stream lazy Java) ─────────────────────────────
+# Java: Stream.of(1,2,3).filter(...).map(...)  — lazy evaluation
+# Python: generators são lazy por natureza
+
+def gerar_ids(inicio: int, fim: int):
+    """Generator = Stream infinito ou lazy"""
+    for i in range(inicio, fim + 1):
+        yield i                        # pausa aqui, retoma na próxima chamada
+
+gen = gerar_ids(1, 1_000_000)
+print(next(gen))    # 1  — só calcula o próximo quando pedido
+print(next(gen))    # 2
+
+# Generator expression (= Stream sem collect())
+quadrados = (n**2 for n in range(1000))   # lazy — não ocupa memória
+soma = sum(n**2 for n in range(1000))     # processa sem lista intermediária
+
+# Exemplo real: processar arquivo linha a linha sem carregar tudo na memória
+def ler_linhas(caminho: str):
+    with open(caminho, encoding="utf-8") as f:
+        for linha in f:
+            yield linha.strip()</code></pre>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       S08 — ERROS & TESTES
+  ════════════════════════════════════════ -->
+  <section class="section" id="s08">
+    <div class="mod-header">
+      <div class="mod-badge yellow">🧪</div>
+      <div>
+        <div class="mod-tag yellow">Fase 2</div>
+        <h2 class="mod-title">Erros & Testes</h2>
+        <p class="mod-desc">Exceções, tratamento de erros e testes com pytest (= JUnit 5 + Mockito).</p>
+      </div>
+    </div>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">Exceções — Java vs Python</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python"># ─── HIERARQUIA DE EXCEÇÕES ───────────────────────────────────────
+# Java: Exception → RuntimeException → suas exceções
+# Python: Exception → suas exceções (não há checked exceptions!)
+
+class DominioException(Exception):
+    """Base exception — = RuntimeException Java"""
+    pass
+
+class PedidoNaoEncontradoException(DominioException):
+    def __init__(self, pedido_id: int):
+        super().__init__(f"Pedido {pedido_id} não encontrado")
+        self.pedido_id = pedido_id
+
+class SaldoInsuficienteException(DominioException):
+    def __init__(self, saldo_atual: float, valor_solicitado: float):
+        super().__init__(
+            f"Saldo insuficiente: R${saldo_atual:.2f} < R${valor_solicitado:.2f}"
+        )
+
+# ─── TRY/EXCEPT (= try/catch Java) ───────────────────────────────
+def processar_pedido(pedido_id: int) -> dict:
+    try:
+        if pedido_id <= 0:
+            raise ValueError("ID deve ser positivo")           # IllegalArgumentException
+        if pedido_id > 100:
+            raise PedidoNaoEncontradoException(pedido_id)
+        return {"id": pedido_id, "status": "PROCESSADO"}
+
+    except PedidoNaoEncontradoException as e:                  # catch específico
+        print(f"Negócio: {e}")
+        raise                                                  # re-throw
+
+    except (ValueError, TypeError) as e:                       # múltiplas exceções
+        print(f"Validação: {e}")
+        return {"erro": str(e)}
+
+    except Exception as e:                                     # catch genérico
+        print(f"Erro inesperado: {type(e).__name__}: {e}")
+        raise
+
+    else:
+        # Executa SOMENTE se nenhuma exceção foi lançada (não existe em Java!)
+        print("Processado com sucesso")
+
+    finally:
+        print("Sempre executa — = finally Java")
+
+
+# ─── PYTEST — = JUnit 5 ──────────────────────────────────────────
+# arquivo: tests/test_servico_pedido.py
+
+import pytest
+from unittest.mock import Mock, patch, MagicMock
+
+# Fixture (= @BeforeEach Java)
+@pytest.fixture
+def repositorio():
+    """Cria mock do repositório para cada teste"""
+    return Mock()                       # = Mockito.mock(Repositorio.class)
+
+@pytest.fixture
+def servico(repositorio):
+    from app.application.services import ServicoPedido
+    return ServicoPedido(repositorio)
+
+# ─── TESTES BÁSICOS ───────────────────────────────────────────────
+def test_criar_pedido_com_dados_validos(servico, repositorio):
+    # Arrange — = given()
+    pedido_esperado = {"id": 1, "descricao": "Notebook"}
+    repositorio.salvar.return_value = pedido_esperado    # = when(repo.salvar()).thenReturn()
+
+    # Act — = when()
+    resultado = servico.criar_pedido("Notebook", 4500.0)
+
+    # Assert — = then()
+    assert resultado == pedido_esperado
+    repositorio.salvar.assert_called_once()              # = verify(repo).salvar()
+
+def test_buscar_pedido_inexistente_lanca_excecao(servico, repositorio):
+    repositorio.buscar_por_id.return_value = None
+
+    with pytest.raises(PedidoNaoEncontradoException) as exc_info:
+        servico.buscar_por_id(999)
+
+    assert exc_info.value.pedido_id == 999
+
+@pytest.mark.parametrize("valor,esperado", [
+    (100.0, 110.0),
+    (200.0, 220.0),
+    (0.0, 0.0),
+])
+def test_calcular_imposto_parametrizado(valor, esperado):   # = @ParameterizedTest
+    from app.domain.models import Pedido
+    pedido = Pedido(id=1, descricao="Teste", valor=valor)
+    assert pedido.calcular_com_imposto(0.1) == esperado
+
+# ─── MOCK DE MÓDULOS ─────────────────────────────────────────────
+def test_com_patch():
+    with patch("app.adapters.outbound.db.repository.engine") as mock_engine:
+        mock_engine.connect.return_value.__enter__ = Mock(return_value=MagicMock())
+        mock_engine.connect.return_value.__exit__ = Mock(return_value=False)
+        # ... teste aqui</code></pre>
+    </div>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">bash</span>
+        <span class="code-label">Executando testes com pytest</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-bash"># Rodar todos os testes (= mvn test)
+pytest
+
+# Com verbose
+pytest -v
+
+# Com cobertura (= JaCoCo)
+pip install pytest-cov
+pytest --cov=app --cov-report=html
+
+# Apenas um módulo
+pytest tests/unit/test_servico_pedido.py
+
+# Apenas testes com marcador
+pytest -m "not integration"</code></pre>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       S09 — FASTAPI (= SPRING BOOT)
+  ════════════════════════════════════════ -->
+  <section class="section" id="s09">
+    <div class="mod-header">
+      <div class="mod-badge green">🌐</div>
+      <div>
+        <div class="mod-tag green">Fase 3</div>
+        <h2 class="mod-title">FastAPI + Arquitetura Hexagonal</h2>
+        <p class="mod-desc">Estrutura hexagonal real com Ports como ABCs, Adapters, DI via Depends(), Pydantic, middleware e Swagger automático.</p>
+      </div>
+    </div>
+
+    <div class="phase-banner green">
+      <span class="phase-icon">🌐</span>
+      <div>
+        <h3>Fase 3 — Backend com FastAPI</h3>
+        <p>Aqui você já tem fluência em Python. É hora de aplicar a Arquitetura Hexagonal de verdade — com contratos explícitos, inversão de dependência e separação real entre domínio e infraestrutura.</p>
+      </div>
+    </div>
+
+    <div class="callout callout-java">
+      <span class="callout-icon"></span>
+      <div class="callout-body">
+        <strong>FastAPI ≈ Spring Boot + Spring MVC + Swagger + Bean Validation</strong>
+        <p>FastAPI entrega validação automática via Pydantic, Swagger em <code>/docs</code> e ReDoc em <code>/redoc</code> sem configuração extra. O <code>Depends()</code> é o sistema de injeção de dependência — equivalente ao <code>@Autowired</code> do Spring.</p>
+      </div>
+    </div>
+
+    <h3 class="section-title">Estrutura Hexagonal na Fase 3</h3>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">text</span>
+        <span class="code-label">Estrutura de projeto — Hexagonal real com FastAPI</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-text">minha-api/
+├── pyproject.toml
+├── .env
+├── alembic/                          # migrations (= Flyway)
+│   └── versions/
+├── tests/
+│   ├── unit/
+│   └── integration/
+└── app/
+    ├── main.py                       # FastAPI app + routers
+    ├── config/
+    │   ├── settings.py               # @ConfigurationProperties
+    │   └── dependencies.py           # @Bean / @Configuration — wiring da DI
+    │
+    ├── domain/                       # ← NÚCLEO — zero dependências externas
+    │   ├── models.py                 # Entidades e Value Objects puros
+    │   ├── exceptions.py             # Exceções de domínio
+    │   └── ports/
+    │       ├── inbound.py            # Ports de entrada  (= interfaces @Service)
+    │       └── outbound.py           # Ports de saída    (= interfaces @Repository)
+    │
+    ├── application/                  # ← CASOS DE USO
+    │   └── services.py               # Implementa inbound ports, usa outbound ports
+    │
+    └── adapters/
+        ├── inbound/
+        │   └── http/
+        │       ├── routes.py         # @RestController — chama application services
+        │       └── schemas.py        # DTOs Pydantic (Request/Response)
+        └── outbound/
+            └── db/
+                ├── models.py         # SQLAlchemy ORM models (@Entity)
+                └── repository.py     # Implementa outbound ports (@Repository)</code></pre>
+    </div>
+
+    <h3 class="section-title">1. Domain — Ports como ABCs (= interfaces Java)</h3>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">app/domain/ports/outbound.py — Port de saída</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python">from abc import ABC, abstractmethod
+from typing import Optional
+from app.domain.models import Pedido
+
+# Port de saída — = interface RepositorioPedido no Spring Hexagonal
+# O domínio define o contrato; a infraestrutura implementa.
+class RepositorioPedidoPort(ABC):
+
+    @abstractmethod
+    def salvar(self, pedido: Pedido) -> Pedido:
+        ...
+
+    @abstractmethod
+    def buscar_por_id(self, pedido_id: int) -> Optional[Pedido]:
+        ...
+
+    @abstractmethod
+    def listar_todos(self) -> list[Pedido]:
+        ...</code></pre>
+    </div>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">app/domain/ports/inbound.py — Port de entrada</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python">from abc import ABC, abstractmethod
+from typing import Optional
+from app.domain.models import Pedido
+
+# Port de entrada — = interface ServicosPedido no Spring Hexagonal
+# Define o que o caso de uso expõe para o mundo externo (HTTP, CLI, etc.)
+class ServicoPedidoPort(ABC):
+
+    @abstractmethod
+    def criar_pedido(self, descricao: str, valor: float) -> Pedido:
+        ...
+
+    @abstractmethod
+    def buscar_pedido(self, pedido_id: int) -> Optional[Pedido]:
+        ...
+
+    @abstractmethod
+    def listar_pedidos(self) -> list[Pedido]:
+        ...</code></pre>
+    </div>
+
+    <h3 class="section-title">2. Application — Caso de Uso implementando os Ports</h3>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">app/application/services.py — @Service do Spring</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python">from typing import Optional
+from app.domain.models import Pedido
+from app.domain.ports.inbound import ServicoPedidoPort
+from app.domain.ports.outbound import RepositorioPedidoPort
+from app.domain.exceptions import PedidoNaoEncontradoException
+
+# Implementa o port de ENTRADA e depende do port de SAÍDA
+# = @Service que implementa interface e injeta @Repository
+class ServicoPedido(ServicoPedidoPort):
+
+    def __init__(self, repositorio: RepositorioPedidoPort):
+        # Depende da ABSTRAÇÃO (port), não da implementação concreta
+        # = @Autowired RepositorioPedidoPort repositorio
+        self._repositorio = repositorio
+
+    def criar_pedido(self, descricao: str, valor: float) -> Pedido:
+        if valor <= 0:
+            raise ValueError("Valor deve ser positivo")
+        pedido = Pedido(descricao=descricao, valor=valor)
+        return self._repositorio.salvar(pedido)
+
+    def buscar_pedido(self, pedido_id: int) -> Optional[Pedido]:
+        pedido = self._repositorio.buscar_por_id(pedido_id)
+        if not pedido:
+            raise PedidoNaoEncontradoException(pedido_id)
+        return pedido
+
+    def listar_pedidos(self) -> list[Pedido]:
+        return self._repositorio.listar_todos()</code></pre>
+    </div>
+
+    <h3 class="section-title">3. Adapter Outbound — Repository implementando o Port</h3>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">app/adapters/outbound/db/repository.py — @Repository</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python">from typing import Optional
+from sqlalchemy.orm import Session
+from sqlalchemy import select
+
+from app.domain.models import Pedido
+from app.domain.ports.outbound import RepositorioPedidoPort
+from app.adapters.outbound.db.models import PedidoORM
+
+# Implementa o port de saída — o domínio não conhece SQLAlchemy
+# = @Repository implements RepositorioPedidoPort
+class RepositorioPedidoSQLAlchemy(RepositorioPedidoPort):
+
+    def __init__(self, session: Session):
+        self._session = session
+
+    def salvar(self, pedido: Pedido) -> Pedido:
+        orm = PedidoORM(descricao=pedido.descricao, valor=pedido.valor)
+        self._session.add(orm)
+        self._session.flush()
+        self._session.refresh(orm)
+        return self._para_dominio(orm)
+
+    def buscar_por_id(self, pedido_id: int) -> Optional[Pedido]:
+        orm = self._session.get(PedidoORM, pedido_id)
+        return self._para_dominio(orm) if orm else None
+
+    def listar_todos(self) -> list[Pedido]:
+        stmt = select(PedidoORM)
+        return [self._para_dominio(o) for o in self._session.scalars(stmt)]
+
+    @staticmethod
+    def _para_dominio(orm: PedidoORM) -> Pedido:
+        # Mapper ORM → Domain (= MapStruct / manual mapping Java)
+        return Pedido(id=orm.id, descricao=orm.descricao, valor=orm.valor)</code></pre>
+    </div>
+
+    <h3 class="section-title">4. Adapter Inbound — HTTP Routes (= @RestController)</h3>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">app/adapters/inbound/http/routes.py — @RestController</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python">from fastapi import APIRouter, Depends, HTTPException, status
+from app.adapters.inbound.http.schemas import CriarPedidoRequest, PedidoResponse
+from app.domain.ports.inbound import ServicoPedidoPort
+from app.domain.exceptions import PedidoNaoEncontradoException
+from app.config.dependencies import get_servico_pedido
+
+router = APIRouter(prefix="/pedidos", tags=["Pedidos"])
+
+# Depende do PORT (abstração), não da implementação concreta
+# = @Autowired ServicoPedidoPort servico  no @RestController Spring
+
+@router.get("/", response_model=list[PedidoResponse])
+async def listar_pedidos(
+    servico: ServicoPedidoPort = Depends(get_servico_pedido)
+):
+    return [PedidoResponse.model_validate(p) for p in servico.listar_pedidos()]
+
+@router.get("/{pedido_id}", response_model=PedidoResponse)
+async def buscar_pedido(
+    pedido_id: int,
+    servico: ServicoPedidoPort = Depends(get_servico_pedido)
+):
+    try:
+        pedido = servico.buscar_pedido(pedido_id)
+        return PedidoResponse.model_validate(pedido)
+    except PedidoNaoEncontradoException as e:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail=str(e))
+
+@router.post("/", response_model=PedidoResponse, status_code=status.HTTP_201_CREATED)
+async def criar_pedido(
+    body: CriarPedidoRequest,
+    servico: ServicoPedidoPort = Depends(get_servico_pedido)
+):
+    pedido = servico.criar_pedido(body.descricao, body.valor)
+    return PedidoResponse.model_validate(pedido)</code></pre>
+    </div>
+
+    <h3 class="section-title">5. Wiring — DI Container (= @Configuration Spring)</h3>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">app/config/dependencies.py — @Configuration + @Bean</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python">from fastapi import Depends
+from sqlalchemy.orm import Session
+
+from app.domain.ports.inbound import ServicoPedidoPort
+from app.domain.ports.outbound import RepositorioPedidoPort
+from app.application.services import ServicoPedido
+from app.adapters.outbound.db.repository import RepositorioPedidoSQLAlchemy
+from app.config.settings import get_db_session   # yield session
+
+# ─── WIRING DAS DEPENDÊNCIAS ─────────────────────────────────────
+# Aqui é onde o Spring faria o @Autowired automático.
+# No FastAPI, o wiring é explícito via funções Depends().
+
+def get_repositorio(session: Session = Depends(get_db_session)) -> RepositorioPedidoPort:
+    # = @Bean RepositorioPedidoPort repositorio() { return new RepositorioPedidoSQLAlchemy(); }
+    return RepositorioPedidoSQLAlchemy(session)
+
+def get_servico_pedido(
+    repositorio: RepositorioPedidoPort = Depends(get_repositorio)
+) -> ServicoPedidoPort:
+    # = @Bean ServicoPedidoPort servico(RepositorioPedidoPort repo) { return new ServicoPedido(repo); }
+    return ServicoPedido(repositorio)
+
+# Para testes — troca a implementação sem mudar nada no domínio/application:
+# app.dependency_overrides[get_servico_pedido] = lambda: ServicoPedidoEmMemoria()
+# ↑ equivalente ao @MockBean do Spring Boot Test</code></pre>
+    </div>
+
+    <div class="callout callout-java">
+      <span class="callout-icon"></span>
+      <div class="callout-body">
+        <strong>O que muda em relação ao Java Hexagonal</strong>
+        <p>No Spring, o container faz o wiring automaticamente por tipo via <code>@Autowired</code>. No FastAPI, o wiring é feito explicitamente nas funções <code>Depends()</code> — mais verboso, mas também mais legível e testável. O resultado arquitetural é idêntico: o domínio nunca enxerga a infraestrutura.</p>
+      </div>
+    </div>
+
+    <h3 class="section-title">Middleware & Exception Handler</h3>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">app/main.py — startup, middleware e exception handlers</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python">import time
+from fastapi import FastAPI, Request
+from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import JSONResponse
+from app.adapters.inbound.http.routes import router
+from app.domain.exceptions import PedidoNaoEncontradoException
+
+app = FastAPI(title="Minha API Hexagonal", version="1.0.0")
+
+# ─── MIDDLEWARE (= OncePerRequestFilter / @WebMvcConfigurer) ──────
+app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
+
+@app.middleware("http")
+async def log_requests(request: Request, call_next):
+    inicio = time.time()
+    response = await call_next(request)
+    print(f"{request.method} {request.url.path} → {response.status_code} ({time.time()-inicio:.3f}s)")
+    return response
+
+# ─── EXCEPTION HANDLERS (= @ControllerAdvice) ────────────────────
+@app.exception_handler(PedidoNaoEncontradoException)
+async def handler_pedido_nao_encontrado(request: Request, exc: PedidoNaoEncontradoException):
+    return JSONResponse(status_code=404, content={"erro": str(exc)})
+
+@app.exception_handler(ValueError)
+async def handler_valor_invalido(request: Request, exc: ValueError):
+    return JSONResponse(status_code=422, content={"erro": str(exc)})
+
+# ─── ROUTERS ─────────────────────────────────────────────────────
+app.include_router(router)
+
+# ─── LIFECYCLE (= @PostConstruct / ApplicationReadyEvent) ─────────
+@app.on_event("startup")
+async def on_startup():
+    print("🚀 API Hexagonal iniciada!")</code></pre>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       S10 — BANCO DE DADOS & ORM
+  ════════════════════════════════════════ -->
+  <section class="section" id="s10">
+    <div class="mod-header">
+      <div class="mod-badge green">🗄️</div>
+      <div>
+        <div class="mod-tag green">Fase 3</div>
+        <h2 class="mod-title">Banco de Dados & ORM</h2>
+        <p class="mod-desc">SQLAlchemy (= JPA/Hibernate), Alembic (= Flyway) e padrão Repository.</p>
+      </div>
+    </div>
+
+    <div class="compare-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr><th>Conceito</th><th>☕ Java/Spring</th><th>🐍 Python</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>ORM principal</td><td>JPA + Hibernate</td><td>SQLAlchemy 2.0</td></tr>
+          <tr><td>Entidade</td><td><code>@Entity</code></td><td><code>class Pedido(Base)</code></td></tr>
+          <tr><td>Repositório</td><td><code>JpaRepository&lt;T, ID&gt;</code></td><td>Classe customizada com <code>Session</code></td></tr>
+          <tr><td>Migrations</td><td>Flyway / Liquibase</td><td>Alembic</td></tr>
+          <tr><td>Transação</td><td><code>@Transactional</code></td><td><code>with session.begin():</code></td></tr>
+          <tr><td>Lazy loading</td><td>FetchType.LAZY (default)</td><td><code>lazy="select"</code> (default)</td></tr>
+          <tr><td>Query JPQL</td><td><code>@Query("SELECT p FROM Pedido p")</code></td><td><code>select(Pedido)</code> / texto</td></tr>
+          <tr><td>Connection Pool</td><td>HikariCP</td><td>SQLAlchemy pool (built-in)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">SQLAlchemy 2.0 — Entidades, Session e Repository</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python">from sqlalchemy import create_engine, String, Float, Boolean, ForeignKey, select
+from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship, Session
+
+# ─── BASE (= JPA EntityManager setup) ────────────────────────────
+class Base(DeclarativeBase):
+    pass
+
+# ─── ENTIDADE (= @Entity @Table) ─────────────────────────────────
+# Java: @Entity @Table(name = "pedidos")
+# public class Pedido { @Id @GeneratedValue Long id; ... }
+class PedidoModel(Base):
+    __tablename__ = "pedidos"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    descricao: Mapped[str] = mapped_column(String(200), nullable=False)
+    valor: Mapped[float] = mapped_column(Float, nullable=False)
+    ativo: Mapped[bool] = mapped_column(Boolean, default=True)
+    cliente_id: Mapped[int] = mapped_column(ForeignKey("clientes.id"))
+
+    # Relacionamento (= @ManyToOne)
+    cliente: Mapped["ClienteModel"] = relationship(back_populates="pedidos", lazy="select")
+
+    def __repr__(self) -> str:
+        return f"<PedidoModel id={self.id} descricao={self.descricao!r}>"
+
+class ClienteModel(Base):
+    __tablename__ = "clientes"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    nome: Mapped[str] = mapped_column(String(100))
+    email: Mapped[str] = mapped_column(String(200), unique=True)
+    pedidos: Mapped[list["PedidoModel"]] = relationship(back_populates="cliente")
+
+# ─── ENGINE & SESSION (= DataSource + EntityManagerFactory) ───────
+DATABASE_URL = "postgresql://user:pass@localhost:5432/minha_db"
+engine = create_engine(DATABASE_URL, pool_size=10, max_overflow=20)
+
+# ─── REPOSITORY PATTERN ───────────────────────────────────────────
+from typing import Optional
+
+class PedidoRepository:
+
+    def __init__(self, session: Session):
+        self._session = session            # = EntityManager injetado
+
+    def buscar_por_id(self, pedido_id: int) -> Optional[PedidoModel]:
+        # Java: return entityManager.find(Pedido.class, id);
+        return self._session.get(PedidoModel, pedido_id)
+
+    def listar_por_cliente(self, cliente_id: int) -> list[PedidoModel]:
+        # Java: @Query("SELECT p FROM Pedido p WHERE p.clienteId = :id")
+        stmt = select(PedidoModel).where(PedidoModel.cliente_id == cliente_id)
+        return list(self._session.scalars(stmt))
+
+    def salvar(self, pedido: PedidoModel) -> PedidoModel:
+        # Java: return entityManager.persist(pedido); ou repository.save()
+        self._session.add(pedido)
+        self._session.flush()
+        self._session.refresh(pedido)
+        return pedido
+
+    def deletar(self, pedido_id: int) -> bool:
+        pedido = self.buscar_por_id(pedido_id)
+        if not pedido:
+            return False
+        self._session.delete(pedido)
+        return True
+
+# ─── DEPENDENCY INJECTION no FastAPI ─────────────────────────────
+from sqlalchemy.orm import sessionmaker
+from fastapi import Depends
+
+SessionLocal = sessionmaker(bind=engine, autocommit=False, autoflush=False)
+
+def get_db():
+    """= @Transactional — abre e fecha sessão por request"""
+    db = SessionLocal()
+    try:
+        yield db
+        db.commit()
+    except Exception:
+        db.rollback()
+        raise
+    finally:
+        db.close()
+
+def get_repo(db: Session = Depends(get_db)) -> PedidoRepository:
+    return PedidoRepository(db)
+
+# Uso na rota:
+# @router.get("/{id}")
+# async def buscar(id: int, repo: PedidoRepository = Depends(get_repo)):
+#     return repo.buscar_por_id(id)</code></pre>
+    </div>
+
+    <h3 class="section-title">Alembic — Migrations (= Flyway)</h3>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">bash</span>
+        <span class="code-label">Alembic — comandos equivalentes ao Flyway</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-bash"># Instalar
+pip install alembic
+
+# Inicializar (= cria pasta alembic/ com alembic.ini)
+alembic init alembic
+
+# Criar migration automática baseada nos models (= Flyway script manual)
+alembic revision --autogenerate -m "criar_tabela_pedidos"
+
+# Aplicar migrations (= mvn flyway:migrate)
+alembic upgrade head
+
+# Ver histórico
+alembic history
+
+# Reverter uma migration (= flyway undo — no Flyway Pro)
+alembic downgrade -1</code></pre>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       S11 — AUTH & SEGURANÇA
+  ════════════════════════════════════════ -->
+  <section class="section" id="s11">
+    <div class="mod-header">
+      <div class="mod-badge green">🔐</div>
+      <div>
+        <div class="mod-tag green">Fase 3</div>
+        <h2 class="mod-title">Auth & Segurança</h2>
+        <p class="mod-desc">JWT, OAuth2, bcrypt e proteção de rotas (= Spring Security).</p>
+      </div>
+    </div>
+
+    <div class="callout callout-java">
+      <span class="callout-icon"></span>
+      <div class="callout-body">
+        <strong>Spring Security ≈ python-jose + passlib + OAuth2PasswordBearer (FastAPI)</strong>
+        <p>O FastAPI não tem um "Security module" monolítico como o Spring Security. Em vez disso, combina: <code>python-jose</code> (JWT), <code>passlib</code> (bcrypt), e <code>OAuth2PasswordBearer</code> nativo do FastAPI.</p>
+      </div>
+    </div>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">JWT Auth — equivalente ao Spring Security + JWT</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python">from datetime import datetime, timedelta
+from typing import Optional
+from jose import JWTError, jwt
+from passlib.context import CryptContext
+from fastapi import Depends, HTTPException, status
+from fastapi.security import OAuth2PasswordBearer, OAuth2PasswordRequestForm
+from pydantic import BaseModel
+
+# ─── CONFIG (= application.yml jwt.secret) ───────────────────────
+SECRET_KEY = "sua-chave-super-secreta-aqui"        # = jwt.secret no Spring
+ALGORITHM = "HS256"
+ACCESS_TOKEN_EXPIRE_MINUTES = 30
+
+# ─── BCRYPT (= BCryptPasswordEncoder no Spring Security) ──────────
+pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
+
+def hash_senha(senha: str) -> str:
+    return pwd_context.hash(senha)             # = encoder.encode(senha)
+
+def verificar_senha(senha: str, hash: str) -> bool:
+    return pwd_context.verify(senha, hash)     # = encoder.matches(senha, hash)
+
+# ─── JWT (= JwtService do Spring) ────────────────────────────────
+def criar_token(data: dict, expires_delta: Optional[timedelta] = None) -> str:
+    payload = data.copy()
+    expira = datetime.utcnow() + (expires_delta or timedelta(minutes=15))
+    payload.update({"exp": expira})
+    return jwt.encode(payload, SECRET_KEY, algorithm=ALGORITHM)
+
+def decodificar_token(token: str) -> Optional[dict]:
+    try:
+        return jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+    except JWTError:
+        return None
+
+# ─── OAUTH2 SCHEME (= SecurityFilterChain) ───────────────────────
+oauth2_scheme = OAuth2PasswordBearer(tokenUrl="/auth/token")
+
+# ─── DEPENDENCY — usuário autenticado (= @AuthenticationPrincipal) ─
+class UsuarioAtual(BaseModel):
+    id: int
+    email: str
+    role: str
+
+async def get_usuario_atual(token: str = Depends(oauth2_scheme)) -> UsuarioAtual:
+    credentials_exception = HTTPException(
+        status_code=status.HTTP_401_UNAUTHORIZED,
+        detail="Token inválido",
+        headers={"WWW-Authenticate": "Bearer"},
+    )
+    payload = decodificar_token(token)
+    if not payload:
+        raise credentials_exception
+
+    email: str = payload.get("sub")
+    if not email:
+        raise credentials_exception
+
+    # Aqui você buscaria o usuário do banco
+    return UsuarioAtual(id=1, email=email, role=payload.get("role", "USER"))
+
+async def requer_admin(usuario: UsuarioAtual = Depends(get_usuario_atual)) -> UsuarioAtual:
+    # = @PreAuthorize("hasRole('ADMIN')") no Spring Security
+    if usuario.role != "ADMIN":
+        raise HTTPException(status_code=403, detail="Acesso negado")
+    return usuario
+
+# ─── ROTAS AUTH ───────────────────────────────────────────────────
+from fastapi import APIRouter
+auth_router = APIRouter(prefix="/auth", tags=["Auth"])
+
+class TokenResponse(BaseModel):
+    access_token: str
+    token_type: str = "bearer"
+
+@auth_router.post("/token", response_model=TokenResponse)
+async def login(form_data: OAuth2PasswordRequestForm = Depends()):
+    # Simula validação — na prática busca do banco
+    if form_data.username != "admin" or form_data.password != "123456":
+        raise HTTPException(status_code=401, detail="Credenciais inválidas")
+
+    token = criar_token(
+        {"sub": form_data.username, "role": "ADMIN"},
+        expires_delta=timedelta(minutes=ACCESS_TOKEN_EXPIRE_MINUTES)
+    )
+    return TokenResponse(access_token=token)
+
+# ─── ROTA PROTEGIDA ──────────────────────────────────────────────
+from fastapi import APIRouter
+api_router = APIRouter()
+
+@api_router.get("/perfil")
+async def meu_perfil(usuario: UsuarioAtual = Depends(get_usuario_atual)):
+    # = @GetMapping("/perfil") @PreAuthorize("isAuthenticated()")
+    return {"usuario": usuario.model_dump()}
+
+@api_router.delete("/admin/recurso/{id}")
+async def deletar_recurso(
+    id: int,
+    admin: UsuarioAtual = Depends(requer_admin)  # = @PreAuthorize("hasRole('ADMIN')")
+):
+    return {"deletado": id, "por": admin.email}</code></pre>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       S12 — ASYNC & CONCORRÊNCIA
+  ════════════════════════════════════════ -->
+  <section class="section" id="s12">
+    <div class="mod-header">
+      <div class="mod-badge purple">⚙️</div>
+      <div>
+        <div class="mod-tag purple">Fase 4</div>
+        <h2 class="mod-title">Async & Concorrência</h2>
+        <p class="mod-desc">asyncio, async/await (= WebFlux/Reactor), threads, multiprocessing e Celery.</p>
+      </div>
+    </div>
+
+    <div class="phase-banner purple">
+      <span class="phase-icon">⚙️</span>
+      <div>
+        <h3>Fase 4 — Avançado & Especialização</h3>
+        <p>Dominar concorrência é o diferencial entre um script Python e um backend de produção de alto desempenho.</p>
+      </div>
+    </div>
+
+    <div class="compare-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr><th>Modelo</th><th>☕ Java</th><th>🐍 Python</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Async I/O</td><td>Spring WebFlux + Project Reactor</td><td><code>asyncio</code> + <code>async/await</code></td></tr>
+          <tr><td>Threads</td><td><code>ExecutorService</code>, <code>CompletableFuture</code></td><td><code>threading</code> + <code>ThreadPoolExecutor</code></td></tr>
+          <tr><td>Multiprocessamento</td><td>Fork/Join Pool</td><td><code>multiprocessing</code></td></tr>
+          <tr><td>Tarefas em background</td><td>Spring Batch / <code>@Async</code></td><td>Celery + RabbitMQ/Redis</td></tr>
+          <tr><td>GIL</td><td>Não existe — threads reais</td><td>Existe — threads boas para I/O, ruins para CPU</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout callout-warn">
+      <span class="callout-icon"></span>
+      <div class="callout-body">
+        <strong>GIL — Global Interpreter Lock</strong>
+        <p>Python tem o GIL: apenas uma thread executa bytecode Python por vez. Para I/O (requests HTTP, banco, arquivos), threads funcionam bem. Para CPU intensivo (cálculo matemático, processamento de imagem), use <code>multiprocessing</code> ou <code>concurrent.futures.ProcessPoolExecutor</code>.</p>
+      </div>
+    </div>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">asyncio — async/await comparado ao Spring WebFlux</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python">import asyncio
+import httpx
+from typing import Any
+
+# ─── FUNÇÃO ASYNC (= Mono<T> / Flux<T> do Reactor) ───────────────
+async def buscar_usuario(user_id: int) -> dict:
+    """= Mono<UserDTO> buscarUsuario(int id)"""
+    async with httpx.AsyncClient() as client:
+        response = await client.get(f"https://api.exemplo.com/users/{user_id}")
+        return response.json()
+
+# ─── PARALELO (= Flux.merge() / CompletableFuture.allOf()) ────────
+async def buscar_dados_do_dashboard() -> dict:
+    """= Mono.zip(buscarUsuario(), buscarPedidos(), buscarSaldo())"""
+
+    # Executa as 3 chamadas em paralelo (não sequencial!)
+    usuario, pedidos, saldo = await asyncio.gather(
+        buscar_usuario(42),
+        buscar_pedidos_usuario(42),
+        buscar_saldo(42),
+    )
+    return {"usuario": usuario, "pedidos": pedidos, "saldo": saldo}
+
+# ─── TASKS EM BACKGROUND ──────────────────────────────────────────
+async def enviar_email(destinatario: str, assunto: str) -> None:
+    await asyncio.sleep(2)          # simula envio de email
+    print(f"Email enviado para {destinatario}: {assunto}")
+
+async def processar_pedido(pedido_id: int) -> dict:
+    # Dispara email em background sem bloquear o request (= @Async Spring)
+    asyncio.create_task(enviar_email("cliente@ex.com", "Pedido confirmado"))
+
+    # Continua processando sem esperar o email
+    return {"pedido_id": pedido_id, "status": "PROCESSADO"}
+
+# ─── TIMEOUT (= Mono.timeout()) ──────────────────────────────────
+async def buscar_com_timeout(url: str, timeout_segundos: float = 5.0) -> Any:
+    try:
+        resultado = await asyncio.wait_for(
+            buscar_dado_externo(url),
+            timeout=timeout_segundos
+        )
+        return resultado
+    except asyncio.TimeoutError:
+        raise Exception(f"Timeout após {timeout_segundos}s")
+
+# ─── CELERY — Filas de tarefas (= Spring Batch / @Async + RabbitMQ) ─
+# pip install celery[redis]
+from celery import Celery
+
+celery_app = Celery(
+    "worker",
+    broker="redis://localhost:6379/0",      # ou RabbitMQ
+    backend="redis://localhost:6379/0"
+)
+
+@celery_app.task(bind=True, max_retries=3, default_retry_delay=60)
+def processar_relatorio_async(self, relatorio_id: int) -> dict:
+    """= @Async + @Retryable do Spring"""
+    try:
+        # Processamento pesado aqui
+        return {"relatorio_id": relatorio_id, "status": "CONCLUIDO"}
+    except Exception as exc:
+        raise self.retry(exc=exc)           # = Spring Retry automático
+
+# Disparar tarefa:
+# processar_relatorio_async.delay(relatorio_id=42)
+# processar_relatorio_async.apply_async(args=[42], countdown=10)  # com delay</code></pre>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       S13 — DOCKER & DEPLOY
+  ════════════════════════════════════════ -->
+  <section class="section" id="s13">
+    <div class="mod-header">
+      <div class="mod-badge purple">🐳</div>
+      <div>
+        <div class="mod-tag purple">Fase 4</div>
+        <h2 class="mod-title">Docker & Deploy</h2>
+        <p class="mod-desc">Containerização, variáveis de ambiente, docker-compose e health checks.</p>
+      </div>
+    </div>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">dockerfile</span>
+        <span class="code-label">Dockerfile — multi-stage (= maven:3.9 + eclipse-temurin)</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-dockerfile"># ─── STAGE 1: dependencies ────────────────────────────────────────
+# Java equivalente: FROM maven:3.9 AS builder
+FROM python:3.11-slim AS builder
+
+WORKDIR /app
+
+# Instalar Poetry
+RUN pip install poetry==1.8.0
+
+# Copiar manifesto de dependências primeiro (cache layer)
+COPY pyproject.toml poetry.lock ./
+
+# Instalar dependências sem criar venv (já está no container)
+RUN poetry config virtualenvs.create false \
+    && poetry install --only main --no-interaction
+
+# ─── STAGE 2: runtime ────────────────────────────────────────────
+FROM python:3.11-slim AS runtime
+
+WORKDIR /app
+
+# Copiar dependências instaladas do builder
+COPY --from=builder /usr/local/lib/python3.11/site-packages /usr/local/lib/python3.11/site-packages
+COPY --from=builder /usr/local/bin /usr/local/bin
+
+# Copiar código da aplicação
+COPY app/ ./app/
+COPY alembic/ ./alembic/
+COPY alembic.ini .
+
+# Usuário não-root (= boa prática de segurança)
+RUN adduser --disabled-password --gecos '' appuser
+USER appuser
+
+EXPOSE 8080
+
+# Health check (= Spring Actuator /health)
+HEALTHCHECK --interval=30s --timeout=10s --start-period=30s --retries=3 \
+  CMD python -c "import httpx; httpx.get('http://localhost:8080/health')" || exit 1
+
+# Startup (= java -jar app.jar)
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8080", "--workers", "4"]</code></pre>
+    </div>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">yaml</span>
+        <span class="code-label">docker-compose.yml — API + PostgreSQL + Redis</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-yaml">version: "3.9"
+
+services:
+  api:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      DATABASE_URL: postgresql://postgres:postgres@db:5432/minha_db
+      REDIS_URL: redis://redis:6379/0
+      SECRET_KEY: ${SECRET_KEY}                   # = application.yml + @Value
+      ENVIRONMENT: production
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: minha_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:</code></pre>
+    </div>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">config/settings.py — Pydantic Settings (= application.yml + @ConfigurationProperties)</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python"># pip install pydantic-settings python-dotenv
+from pydantic_settings import BaseSettings
+from functools import lru_cache
+
+class Settings(BaseSettings):
+    # Lê do .env ou variáveis de ambiente (= @Value do Spring)
+    app_name: str = "Minha API"
+    environment: str = "development"
+    debug: bool = False
+
+    database_url: str
+    redis_url: str = "redis://localhost:6379/0"
+
+    secret_key: str
+    access_token_expire_minutes: int = 30
+
+    class Config:
+        env_file = ".env"                    # = application.yml
+        case_sensitive = False
+
+@lru_cache()
+def get_settings() -> Settings:
+    return Settings()                        # singleton — = @Bean @Singleton
+
+# Uso:
+# settings = get_settings()
+# print(settings.database_url)
+
+# Como dependency FastAPI:
+# async def rota(settings: Settings = Depends(get_settings)):
+#     ...</code></pre>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       S14 — DATA SCIENCE & IA
+  ════════════════════════════════════════ -->
+  <section class="section" id="s14">
+    <div class="mod-header">
+      <div class="mod-badge purple">🤖</div>
+      <div>
+        <div class="mod-tag purple">Fase 4</div>
+        <h2 class="mod-title">Data Science & IA</h2>
+        <p class="mod-desc">NumPy, Pandas, Scikit-learn, LLMs e o ecossistema de IA Python.</p>
+      </div>
+    </div>
+
+    <div class="callout callout-python">
+      <span class="callout-icon"></span>
+      <div class="callout-body">
+        <strong>Por que Python domina IA/Data Science?</strong>
+        <p>NumPy, Pandas, TensorFlow, PyTorch, Scikit-learn, Jupyter Notebooks — todo o ecossistema de IA/ML foi construído em Python. Não há equivalente Java remotamente comparável. Essa é a especialização mais poderosa do Python para quem vem do mundo backend Java.</p>
+      </div>
+    </div>
+
+    <h3 class="section-title">Stack de Data Science</h3>
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-tag blue">Fundação</div>
+        <div class="card-icon">🔢</div>
+        <h4>NumPy</h4>
+        <p>Arrays N-dimensionais de alta performance. Base de toda computação científica Python. Operações vetorizadas sem loops.</p>
+      </div>
+      <div class="card">
+        <div class="card-tag blue">Análise</div>
+        <div class="card-icon">🐼</div>
+        <h4>Pandas</h4>
+        <p>DataFrames para análise de dados tabulares. Equivalente ao Excel programático + SQL. Essencial para ETL e análise exploratória.</p>
+      </div>
+      <div class="card">
+        <div class="card-tag green">Machine Learning</div>
+        <div class="card-icon">🧠</div>
+        <h4>Scikit-learn</h4>
+        <p>ML clássico: regressão, classificação, clustering, pré-processamento. API consistente e excelente documentação.</p>
+      </div>
+      <div class="card">
+        <div class="card-tag purple">Deep Learning</div>
+        <div class="card-icon">🔥</div>
+        <h4>PyTorch</h4>
+        <p>Framework de deep learning favorito da pesquisa. Dinâmico, pythônico e usado pela maioria dos modelos de estado da arte.</p>
+      </div>
+      <div class="card">
+        <div class="card-tag yellow">LLMs</div>
+        <div class="card-icon">🦜</div>
+        <h4>LangChain / LlamaIndex</h4>
+        <p>Frameworks para construir aplicações com LLMs (GPT, Claude, Llama). RAG, agentes, memory, tools — tudo em Python.</p>
+      </div>
+      <div class="card">
+        <div class="card-tag green">Visualização</div>
+        <div class="card-icon">📊</div>
+        <h4>Matplotlib / Plotly</h4>
+        <p>Matplotlib para gráficos estáticos e científicos. Plotly para dashboards interativos. Seaborn para visualizações estatísticas elegantes.</p>
+      </div>
+    </div>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">Pandas — análise de dados estilo SQL/Stream Java</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python">import pandas as pd
+import numpy as np
+
+# ─── CARREGAR DADOS ───────────────────────────────────────────────
+df = pd.read_csv("pedidos.csv")             # = JDBC resultSet → List<Pedido>
+df_json = pd.read_json("dados.json")
+df_sql = pd.read_sql("SELECT * FROM pedidos", con=engine)
+
+# ─── EXPLORAÇÃO ───────────────────────────────────────────────────
+print(df.head(10))           # primeiras 10 linhas
+print(df.info())             # tipos e nulos — = describe fields
+print(df.describe())         # estatísticas — min, max, mean, std
+print(df.shape)              # (linhas, colunas)
+
+# ─── FILTRO (= WHERE SQL / stream().filter()) ─────────────────────
+pedidos_ativos = df[df["status"] == "ATIVO"]
+pedidos_caros = df[df["valor"] > 1000]
+pedidos_filtrados = df[(df["status"] == "ATIVO") & (df["valor"] > 500)]
+
+# ─── SELEÇÃO DE COLUNAS (= SELECT SQL / stream().map()) ──────────
+df[["id", "descricao", "valor"]]
+
+# ─── AGRUPAMENTO (= GROUP BY / Collectors.groupingBy()) ───────────
+por_status = df.groupby("status")["valor"].agg(["sum", "mean", "count"])
+por_cliente = df.groupby("cliente_id").agg(
+    total_pedidos=("id", "count"),
+    valor_total=("valor", "sum"),
+    ticket_medio=("valor", "mean")
+)
+
+# ─── JOIN (= INNER JOIN SQL) ─────────────────────────────────────
+clientes = pd.read_csv("clientes.csv")
+df_completo = pd.merge(df, clientes, on="cliente_id", how="left")
+
+# ─── ORDENAÇÃO (= ORDER BY) ──────────────────────────────────────
+df.sort_values("valor", ascending=False).head(10)
+
+# ─── CRIAÇÃO DE COLUNA ────────────────────────────────────────────
+df["valor_com_imposto"] = df["valor"] * 1.1
+df["descricao_upper"] = df["descricao"].str.upper()
+df["mes"] = pd.to_datetime(df["criado_em"]).dt.month
+
+# ─── EXPORTAR ────────────────────────────────────────────────────
+df.to_csv("resultado.csv", index=False)
+df.to_json("resultado.json", orient="records")
+df.to_parquet("resultado.parquet")   # formato colunares eficiente</code></pre>
+    </div>
+
+    <div class="code-block">
+      <div class="code-header">
+        <span class="code-lang">python</span>
+        <span class="code-label">LLM Integration — usando Claude/OpenAI via Python</span>
+        <button class="copy-btn"><span>⎘</span> Copiar</button>
+      </div>
+      <pre><code class="language-python"># pip install anthropic
+import anthropic
+
+client = anthropic.Anthropic(api_key="sk-...")
+
+def classificar_pedido(descricao: str) -> str:
+    """Usa Claude para classificar automaticamente um pedido"""
+    message = client.messages.create(
+        model="claude-opus-4-6",
+        max_tokens=100,
+        messages=[{
+            "role": "user",
+            "content": f"Classifique em uma palavra: Eletrônicos, Roupas, Alimentos, Serviços.\nPedido: {descricao}"
+        }]
+    )
+    return message.content[0].text.strip()
+
+# ─── LANGCHAIN — RAG (Retrieval Augmented Generation) ────────────
+from langchain_anthropic import ChatAnthropic
+from langchain_community.vectorstores import FAISS
+from langchain_openai import OpenAIEmbeddings
+from langchain.chains import RetrievalQA
+
+llm = ChatAnthropic(model="claude-opus-4-6")
+embeddings = OpenAIEmbeddings()
+
+# Indexar documentos da empresa
+vectorstore = FAISS.from_texts(
+    texts=["Política de devolução: 30 dias...", "Suporte: seg-sex 9h-18h..."],
+    embedding=embeddings
+)
+
+# Chain de Q&A sobre os documentos
+qa_chain = RetrievalQA.from_chain_type(
+    llm=llm,
+    chain_type="stuff",
+    retriever=vectorstore.as_retriever()
+)
+
+resposta = qa_chain.invoke("Qual é a política de devolução?")
+print(resposta["result"])</code></pre>
+    </div>
+
+    <div class="callout callout-tip">
+      <span class="callout-icon"></span>
+      <div class="callout-body">
+        <strong>Próximos passos recomendados</strong>
+        <p>Com backend Python dominado, considere aprender: <strong>Jupyter Notebooks</strong> para análise exploratória → <strong>Pandas + NumPy</strong> para manipulação de dados → <strong>Scikit-learn</strong> para ML clássico → <strong>FastAPI + modelos</strong> para servir predições como API REST — exatamente o que você já sabe fazer com Spring Boot.</p>
+      </div>
+    </div>
+
+    <!-- PAGE NAV -->
+    <div class="page-nav">
+      <a href="#s13">
+        <span class="nav-label">← Anterior</span>
+        <span class="nav-title">Docker & Deploy</span>
+      </a>
+      <div class="spacer"></div>
+      <a href="#s00">
+        <span class="nav-label">↑ Voltar ao topo</span>
+        <span class="nav-title">Visão Geral</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- MOBILE TOGGLE -->
+<button class="mobile-toggle" id="mobileToggle" aria-label="Menu">☰</button>
+
+<script src="script.js"></script>
+</body>
+</html>
